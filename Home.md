@@ -2,9 +2,7 @@ Add new kodi source from
 
 https://moromete.github.io/repository.moromete.addons/
 
-Install from zip file "Moromete's repository"
-
-repository.moromete.addons.zip
+Install from zip file "Moromete's repository" repository.moromete.addons.zip
 
 Install "Streams" plugin from "Moromete's repository" \ "Video addons"
 
