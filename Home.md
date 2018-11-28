@@ -1,3 +1,12 @@
-[ Raspberry Pi XBMC](http://streams.magazinmixt.ro/en/modules/wiki/wiki_rasp_xbmc_streams.html)
+Add new kodi source from
+https://moromete.github.io/repository.moromete.addons/
+Install from zip file "Moromete's repository"
+repository.moromete.addons.zip
+Install "Streams" plugin from "Moromete's repository" \ "Video addons"
 
-[ XBMC + Streams plugin (Linux) ](http://streams.magazinmixt.ro/en/modules/wiki/wiki_linux_xbmc_streams.html)
+For version 0.5.7 to keep working with old channel list you must put on the 
+addon settings \ Channel list \ Remote channel list URL 
+the following url 
+https://moromete.github.io/repository.moromete.addons/plugin.video.streams/streams.json
+
+
