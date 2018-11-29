@@ -1,4 +1,4 @@
-Add new kodi source from
+Add new kodi source in System \ File manager \ Add source
 
 https://moromete.github.io/repository.moromete.addons/
 
