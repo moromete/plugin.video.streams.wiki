@@ -1,7 +1,8 @@
 **Update 05/08/2019**
 
 Since acestream engine will work only on a subscription base account. A new engine was modified to skip that:
-https://t.me/s/AceStreamMOD .
+https://t.me/s/AceStreamMOD.
+
 I tested with [acestream_3.1.46](https://moromete.github.io/repository.moromete.addons/plugin.video.streams/acestream_3.1.46_Py2.7.16+_LinaroNDK_webUI_ARMv7.tar.gz) and it works OK on a raspberry pi 2
 so you can download it directly from this repo if you don't want to use telegram. But new versions will be available only by telegram.
 
