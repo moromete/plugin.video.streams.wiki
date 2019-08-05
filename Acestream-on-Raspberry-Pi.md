@@ -11,7 +11,7 @@ The steps to install are the same:
 * tar -xzf  acestream_3.1.46_Py2.7.16+_LinaroNDK_webUI_ARMv7.tar.gz
 * nano .config/autostart.sh
 * add the line:
-* /storage/acestream.engine/acestream.start --client-console &
+* /storage/acestream.engine/acestream.start &
 * save file by pressing Ctrl+x
 
 ***
