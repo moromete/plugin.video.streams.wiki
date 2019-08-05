@@ -1,4 +1,5 @@
 Update 05/08/2019
+
 Since acestream engine will work only on a subscription base account. A new engine was modified to skip that:
 https://t.me/s/AceStreamMOD
 I tested with https://moromete.github.io/repository.moromete.addons/plugin.video.streams/acestream_3.1.46_Py2.7.16+_LinaroNDK_webUI_ARMv7.tar.gz and it works ok on a raspberry pi 2
