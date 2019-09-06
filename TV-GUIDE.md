@@ -4,7 +4,7 @@ https://github.com/primaeval/script.tvguide.fullscreen/wiki
 
 from the repo:
 
-https://github.com/primaeval/repository.primaeval/raw/master/zips/repository.primaeval/repository.primaeval-0.0.2.zip
+https://github.com/primaeval/repository.primaeval
 
 with the following settings:
 
