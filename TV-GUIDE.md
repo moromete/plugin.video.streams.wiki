@@ -14,5 +14,7 @@ Source -> XMLTV Url: **https://moromete.github.io/repository.moromete.addons/plu
 
 Source -> MD5 Check: **ON**
 
+Source -> File download interval: **12 hours**
+
 Playback -> Use alternate streaming method: **ON** _(needed for streams and digionline addons)_
 
